@@ -55,7 +55,7 @@
   <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
   <img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongoose/mongoose-original.svg" height="40" alt="mongoose logo"  />
+<img src="https://github.com/devicons/devicon/blob/v2.17.0/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
   <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql" />
   <img width="12" />
@@ -66,7 +66,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite" />
   <img width="12" />
   <br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="40" alt="postman logo"  />
+<img src="https://github.com/devicons/devicon/blob/v2.17.0/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
   <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
   <img width="12" />
@@ -92,15 +92,12 @@
   <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi" />
   <img width="12" />
-  
+
   <br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" height="40" alt="adobe photoshop logo"  />
+<img src="https://github.com/devicons/devicon/blob/v2.17.0/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
   <img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-original.svg" height="40" alt="adobe illustrator logo"  />
+<img src="https://github.com/devicons/devicon/blob/v2.17.0/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo"  />
   <img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <br>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="40" alt="latex logo"  />
 </div>
 
@@ -108,5 +105,5 @@
   
   ## GitHub Stats
   <img src="https://streak-stats.demolab.com/?user=Abdelouahab-Aourar&theme=tokyonight" alt="GitHub Streak" /> <br>
-  <img src="https://ghstats.dev/api/card?username=Abdelouahab-Aourar" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Abdelouahab-aourar&show=contributions,prs_merged_percentage&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </div>

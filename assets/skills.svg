@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 432" width="1200" height="432" role="img" aria-labelledby="skillsTitle skillsDesc">
+  <title id="skillsTitle">Animated tech stack marquee</title>
+  <desc id="skillsDesc">Scrolling rows of technologies: languages, web and mobile, backend and data, AI and machine learning, tools and DevOps.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1e"/>
+      <stop offset="1" stop-color="#0e1528"/>
+    </linearGradient>
+    <linearGradient id="heading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c0caf5"/>
+      <stop offset="0.5" stop-color="#7dcfff"/>
+      <stop offset="1" stop-color="#bb9af7"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#bb9af7" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="skillsClip"><rect x="196" y="120" width="984" height="290"/></clipPath>
+    <linearGradient id="fadeGrad" x1="196" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.06" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.93" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="432">
+      <rect x="196" y="120" width="984" height="290" fill="url(#fadeGrad)"/>
+    </mask>
+    <style><![CDATA[
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .sdot { animation: dotPulse 3.2s ease-in-out infinite; }
+    @keyframes dotPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .liveDot { animation: livePulse 2s ease-in-out infinite; }
+    @keyframes livePulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    
+    @keyframes mq1 { from { transform: translateX(0px); } to { transform: translateX(-1003px); } }
+    .mq1 { animation: mq1 38s linear infinite; }
+    @keyframes mq2 { from { transform: translateX(-1948px); } to { transform: translateX(0px); } }
+    .mq2 { animation: mq2 42s linear infinite; }
+    @keyframes mq3 { from { transform: translateX(0px); } to { transform: translateX(-1016px); } }
+    .mq3 { animation: mq3 40s linear infinite; }
+    @keyframes mq4 { from { transform: translateX(-1077px); } to { transform: translateX(0px); } }
+    .mq4 { animation: mq4 36s linear infinite; }
+    @keyframes mq5 { from { transform: translateX(0px); } to { transform: translateX(-1728px); } }
+    .mq5 { animation: mq5 44s linear infinite; }
+    ]]></style>
+  </defs>
+  <rect width="1200" height="432" rx="26" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="430.5" rx="25.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+
+  <!-- header -->
+  <text x="52" y="44" class="mono" font-size="13.5" letter-spacing="2.2" fill="#7dcfff">// SKILLS &amp; TOOLKIT</text>
+  <text x="52" y="90" font-size="34" font-weight="800" fill="url(#heading)">Tech Stack</text>
+  <text x="52" y="118" font-size="15" fill="#8f9dc2">Languages, frameworks and tools I use to design, build and ship intelligent software.</text>
+
+  <!-- status chip -->
+  <rect x="970" y="56" width="178" height="32" rx="16" fill="#9ece6a" fill-opacity="0.08" stroke="#9ece6a" stroke-opacity="0.32"/>
+  <circle class="liveDot" cx="990" cy="72" r="4" fill="#9ece6a"/>
+  <text x="1004" y="76.5" class="mono" font-size="12" letter-spacing="1" fill="#a7d98b">ALWAYS LEARNING</text>
+
+  <!-- rows -->
+  
+      <g class="skillRow">
+        <circle cx="52" cy="157" r="4" fill="#7aa2f7"/>
+        <text x="66" y="161.5" class="mono" font-size="12" letter-spacing="1.4" fill="#8f9dc2">LANGUAGES</text>
+        <g clip-path="url(#skillsClip)">
+          <g mask="url(#fade)">
+            <g class="mq1">
+              <g>
+        <rect x="0" y="138" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="21" cy="157" r="4.5" fill="#f34b7d" style="animation-delay:-0.00s"/>
+        <text x="36" y="162.5" class="mono" font-size="14.5" fill="#d7def7">C++</text>
+      </g>
+        <g>
+        <rect x="91" y="138" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="112" cy="157" r="4.5" fill="#ffd43b" style="animation-delay:-0.43s"/>
+        <text x="127" y="162.5" class="mono" font-size="14.5" fill="#d7def7">Python</text>
+      </g>
+        <g>
+        <rect x="208" y="138" width="88" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="229" cy="157" r="4.5" fill="#dea584" style="animation-delay:-0.86s"/>
+        <text x="244" y="162.5" class="mono" font-size="14.5" fill="#d7def7">Rust</text>
+      </g>
+        <g>
+        <rect x="308" y="138" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="329" cy="157" r="4.5" fill="#8892be" style="animation-delay:-1.29s"/>
+        <text x="344" y="162.5" class="mono" font-size="14.5" fill="#d7def7">PHP</text>
+      </g>
+        <g>
+        <rect x="399" y="138" width="140" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="420" cy="157" r="4.5" fill="#f7df1e" style="animation-delay:-1.72s"/>
+        <text x="435" y="162.5" class="mono" font-size="14.5" fill="#d7def7">JavaScript</text>
+      </g>
+        <g>
+        <rect x="551" y="138" width="140" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="572" cy="157" r="4.5" fill="#4d86e0" style="animation-delay:-2.15s"/>
+        <text x="587" y="162.5" class="mono" font-size="14.5" fill="#d7def7">TypeScript</text>
+      </g>
+        <g>
+        <rect x="703" y="138" width="88" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="724" cy="157" r="4.5" fill="#2bb7f6" style="animation-delay:-2.58s"/>
+        <text x="739" y="162.5" class="mono" font-size="14.5" fill="#d7def7">Dart</text>
+      </g>
+        <g>
+        <rect x="803" y="138" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="824" cy="157" r="4.5" fill="#e38c00" style="animation-delay:-0.01s"/>
+        <text x="839" y="162.5" class="mono" font-size="14.5" fill="#d7def7">SQL</text>
+      </g>
+        <g>
+        <rect x="894" y="138" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="915" cy="157" r="4.5" fill="#5fb3a1" style="animation-delay:-0.44s"/>
+        <text x="930" y="162.5" class="mono" font-size="14.5" fill="#d7def7">LaTeX</text>
+      </g>
+              <g>
+        <rect x="1003" y="138" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1024" cy="157" r="4.5" fill="#f34b7d" style="animation-delay:-0.00s"/>
+        <text x="1039" y="162.5" class="mono" font-size="14.5" fill="#d7def7">C++</text>
+      </g>
+        <g>
+        <rect x="1094" y="138" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1115" cy="157" r="4.5" fill="#ffd43b" style="animation-delay:-0.43s"/>
+        <text x="1130" y="162.5" class="mono" font-size="14.5" fill="#d7def7">Python</text>
+      </g>
+        <g>
+        <rect x="1211" y="138" width="88" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1232" cy="157" r="4.5" fill="#dea584" style="animation-delay:-0.86s"/>
+        <text x="1247" y="162.5" class="mono" font-size="14.5" fill="#d7def7">Rust</text>
+      </g>
+        <g>
+        <rect x="1311" y="138" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1332" cy="157" r="4.5" fill="#8892be" style="animation-delay:-1.29s"/>
+        <text x="1347" y="162.5" class="mono" font-size="14.5" fill="#d7def7">PHP</text>
+      </g>
+        <g>
+        <rect x="1402" y="138" width="140" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1423" cy="157" r="4.5" fill="#f7df1e" style="animation-delay:-1.72s"/>
+        <text x="1438" y="162.5" class="mono" font-size="14.5" fill="#d7def7">JavaScript</text>
+      </g>
+        <g>
+        <rect x="1554" y="138" width="140" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1575" cy="157" r="4.5" fill="#4d86e0" style="animation-delay:-2.15s"/>
+        <text x="1590" y="162.5" class="mono" font-size="14.5" fill="#d7def7">TypeScript</text>
+      </g>
+        <g>
+        <rect x="1706" y="138" width="88" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1727" cy="157" r="4.5" fill="#2bb7f6" style="animation-delay:-2.58s"/>
+        <text x="1742" y="162.5" class="mono" font-size="14.5" fill="#d7def7">Dart</text>
+      </g>
+        <g>
+        <rect x="1806" y="138" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1827" cy="157" r="4.5" fill="#e38c00" style="animation-delay:-0.01s"/>
+        <text x="1842" y="162.5" class="mono" font-size="14.5" fill="#d7def7">SQL</text>
+      </g>
+        <g>
+        <rect x="1897" y="138" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1918" cy="157" r="4.5" fill="#5fb3a1" style="animation-delay:-0.44s"/>
+        <text x="1933" y="162.5" class="mono" font-size="14.5" fill="#d7def7">LaTeX</text>
+      </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="skillRow">
+        <circle cx="52" cy="211" r="4" fill="#7dcfff"/>
+        <text x="66" y="215.5" class="mono" font-size="12" letter-spacing="1.4" fill="#8f9dc2">WEB &amp; MOBILE</text>
+        <g clip-path="url(#skillsClip)">
+          <g mask="url(#fade)">
+            <g class="mq2">
+              <g>
+        <rect x="0" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="21" cy="211" r="4.5" fill="#61dafb" style="animation-delay:-0.70s"/>
+        <text x="36" y="216.5" class="mono" font-size="14.5" fill="#d7def7">React</text>
+      </g>
+        <g>
+        <rect x="109" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="130" cy="211" r="4.5" fill="#e6edf3" style="animation-delay:-1.13s"/>
+        <text x="145" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Next.js</text>
+      </g>
+        <g>
+        <rect x="235" y="192" width="157" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="256" cy="211" r="4.5" fill="#38bdf8" style="animation-delay:-1.56s"/>
+        <text x="271" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Tailwind CSS</text>
+      </g>
+        <g>
+        <rect x="404" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="425" cy="211" r="4.5" fill="#54c5f8" style="animation-delay:-1.99s"/>
+        <text x="440" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Flutter</text>
+      </g>
+        <g>
+        <rect x="530" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="551" cy="211" r="4.5" fill="#e34f26" style="animation-delay:-2.42s"/>
+        <text x="566" y="216.5" class="mono" font-size="14.5" fill="#d7def7">HTML5</text>
+      </g>
+        <g>
+        <rect x="639" y="192" width="88" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="660" cy="211" r="4.5" fill="#4b9bea" style="animation-delay:-2.85s"/>
+        <text x="675" y="216.5" class="mono" font-size="14.5" fill="#d7def7">CSS3</text>
+      </g>
+        <g>
+        <rect x="739" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="760" cy="211" r="4.5" fill="#a6b3cc" style="animation-delay:-0.28s"/>
+        <text x="775" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Express</text>
+      </g>
+        <g>
+        <rect x="865" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="886" cy="211" r="4.5" fill="#ffc131" style="animation-delay:-0.71s"/>
+        <text x="901" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Tauri</text>
+      </g>
+        <g>
+        <rect x="974" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="995" cy="211" r="4.5" fill="#61dafb" style="animation-delay:-1.14s"/>
+        <text x="1010" y="216.5" class="mono" font-size="14.5" fill="#d7def7">React</text>
+      </g>
+        <g>
+        <rect x="1083" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1104" cy="211" r="4.5" fill="#e6edf3" style="animation-delay:-1.57s"/>
+        <text x="1119" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Next.js</text>
+      </g>
+        <g>
+        <rect x="1209" y="192" width="157" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1230" cy="211" r="4.5" fill="#38bdf8" style="animation-delay:-2.00s"/>
+        <text x="1245" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Tailwind CSS</text>
+      </g>
+        <g>
+        <rect x="1378" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1399" cy="211" r="4.5" fill="#54c5f8" style="animation-delay:-2.43s"/>
+        <text x="1414" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Flutter</text>
+      </g>
+        <g>
+        <rect x="1504" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1525" cy="211" r="4.5" fill="#e34f26" style="animation-delay:-2.86s"/>
+        <text x="1540" y="216.5" class="mono" font-size="14.5" fill="#d7def7">HTML5</text>
+      </g>
+        <g>
+        <rect x="1613" y="192" width="88" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1634" cy="211" r="4.5" fill="#4b9bea" style="animation-delay:-0.29s"/>
+        <text x="1649" y="216.5" class="mono" font-size="14.5" fill="#d7def7">CSS3</text>
+      </g>
+        <g>
+        <rect x="1713" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1734" cy="211" r="4.5" fill="#a6b3cc" style="animation-delay:-0.72s"/>
+        <text x="1749" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Express</text>
+      </g>
+        <g>
+        <rect x="1839" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1860" cy="211" r="4.5" fill="#ffc131" style="animation-delay:-1.15s"/>
+        <text x="1875" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Tauri</text>
+      </g>
+              <g>
+        <rect x="1948" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1969" cy="211" r="4.5" fill="#61dafb" style="animation-delay:-0.70s"/>
+        <text x="1984" y="216.5" class="mono" font-size="14.5" fill="#d7def7">React</text>
+      </g>
+        <g>
+        <rect x="2057" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2078" cy="211" r="4.5" fill="#e6edf3" style="animation-delay:-1.13s"/>
+        <text x="2093" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Next.js</text>
+      </g>
+        <g>
+        <rect x="2183" y="192" width="157" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2204" cy="211" r="4.5" fill="#38bdf8" style="animation-delay:-1.56s"/>
+        <text x="2219" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Tailwind CSS</text>
+      </g>
+        <g>
+        <rect x="2352" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2373" cy="211" r="4.5" fill="#54c5f8" style="animation-delay:-1.99s"/>
+        <text x="2388" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Flutter</text>
+      </g>
+        <g>
+        <rect x="2478" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2499" cy="211" r="4.5" fill="#e34f26" style="animation-delay:-2.42s"/>
+        <text x="2514" y="216.5" class="mono" font-size="14.5" fill="#d7def7">HTML5</text>
+      </g>
+        <g>
+        <rect x="2587" y="192" width="88" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2608" cy="211" r="4.5" fill="#4b9bea" style="animation-delay:-2.85s"/>
+        <text x="2623" y="216.5" class="mono" font-size="14.5" fill="#d7def7">CSS3</text>
+      </g>
+        <g>
+        <rect x="2687" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2708" cy="211" r="4.5" fill="#a6b3cc" style="animation-delay:-0.28s"/>
+        <text x="2723" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Express</text>
+      </g>
+        <g>
+        <rect x="2813" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2834" cy="211" r="4.5" fill="#ffc131" style="animation-delay:-0.71s"/>
+        <text x="2849" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Tauri</text>
+      </g>
+        <g>
+        <rect x="2922" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2943" cy="211" r="4.5" fill="#61dafb" style="animation-delay:-1.14s"/>
+        <text x="2958" y="216.5" class="mono" font-size="14.5" fill="#d7def7">React</text>
+      </g>
+        <g>
+        <rect x="3031" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3052" cy="211" r="4.5" fill="#e6edf3" style="animation-delay:-1.57s"/>
+        <text x="3067" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Next.js</text>
+      </g>
+        <g>
+        <rect x="3157" y="192" width="157" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3178" cy="211" r="4.5" fill="#38bdf8" style="animation-delay:-2.00s"/>
+        <text x="3193" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Tailwind CSS</text>
+      </g>
+        <g>
+        <rect x="3326" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3347" cy="211" r="4.5" fill="#54c5f8" style="animation-delay:-2.43s"/>
+        <text x="3362" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Flutter</text>
+      </g>
+        <g>
+        <rect x="3452" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3473" cy="211" r="4.5" fill="#e34f26" style="animation-delay:-2.86s"/>
+        <text x="3488" y="216.5" class="mono" font-size="14.5" fill="#d7def7">HTML5</text>
+      </g>
+        <g>
+        <rect x="3561" y="192" width="88" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3582" cy="211" r="4.5" fill="#4b9bea" style="animation-delay:-0.29s"/>
+        <text x="3597" y="216.5" class="mono" font-size="14.5" fill="#d7def7">CSS3</text>
+      </g>
+        <g>
+        <rect x="3661" y="192" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3682" cy="211" r="4.5" fill="#a6b3cc" style="animation-delay:-0.72s"/>
+        <text x="3697" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Express</text>
+      </g>
+        <g>
+        <rect x="3787" y="192" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3808" cy="211" r="4.5" fill="#ffc131" style="animation-delay:-1.15s"/>
+        <text x="3823" y="216.5" class="mono" font-size="14.5" fill="#d7def7">Tauri</text>
+      </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="skillRow">
+        <circle cx="52" cy="265" r="4" fill="#bb9af7"/>
+        <text x="66" y="269.5" class="mono" font-size="12" letter-spacing="1.4" fill="#8f9dc2">BACKEND &amp; DATA</text>
+        <g clip-path="url(#skillsClip)">
+          <g mask="url(#fade)">
+            <g class="mq3">
+              <g>
+        <rect x="0" y="246" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="21" cy="265" r="4.5" fill="#00c7b7" style="animation-delay:-1.40s"/>
+        <text x="36" y="270.5" class="mono" font-size="14.5" fill="#d7def7">FastAPI</text>
+      </g>
+        <g>
+        <rect x="126" y="246" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="147" cy="265" r="4.5" fill="#7b8cff" style="animation-delay:-1.83s"/>
+        <text x="162" y="270.5" class="mono" font-size="14.5" fill="#d7def7">Prisma</text>
+      </g>
+        <g>
+        <rect x="243" y="246" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="264" cy="265" r="4.5" fill="#47a248" style="animation-delay:-2.26s"/>
+        <text x="279" y="270.5" class="mono" font-size="14.5" fill="#d7def7">MongoDB</text>
+      </g>
+        <g>
+        <rect x="369" y="246" width="140" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="390" cy="265" r="4.5" fill="#5b8def" style="animation-delay:-2.69s"/>
+        <text x="405" y="270.5" class="mono" font-size="14.5" fill="#d7def7">PostgreSQL</text>
+      </g>
+        <g>
+        <rect x="521" y="246" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="542" cy="265" r="4.5" fill="#3a9ad9" style="animation-delay:-0.12s"/>
+        <text x="557" y="270.5" class="mono" font-size="14.5" fill="#d7def7">MySQL</text>
+      </g>
+        <g>
+        <rect x="630" y="246" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="651" cy="265" r="4.5" fill="#4d9bdb" style="animation-delay:-0.55s"/>
+        <text x="666" y="270.5" class="mono" font-size="14.5" fill="#d7def7">SQLite</text>
+      </g>
+        <g>
+        <rect x="747" y="246" width="131" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="768" cy="265" r="4.5" fill="#9ece6a" style="animation-delay:-0.98s"/>
+        <text x="783" y="270.5" class="mono" font-size="14.5" fill="#d7def7">REST APIs</text>
+      </g>
+        <g>
+        <rect x="890" y="246" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="911" cy="265" r="4.5" fill="#f37726" style="animation-delay:-1.41s"/>
+        <text x="926" y="270.5" class="mono" font-size="14.5" fill="#d7def7">Jupyter</text>
+      </g>
+              <g>
+        <rect x="1016" y="246" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1037" cy="265" r="4.5" fill="#00c7b7" style="animation-delay:-1.40s"/>
+        <text x="1052" y="270.5" class="mono" font-size="14.5" fill="#d7def7">FastAPI</text>
+      </g>
+        <g>
+        <rect x="1142" y="246" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1163" cy="265" r="4.5" fill="#7b8cff" style="animation-delay:-1.83s"/>
+        <text x="1178" y="270.5" class="mono" font-size="14.5" fill="#d7def7">Prisma</text>
+      </g>
+        <g>
+        <rect x="1259" y="246" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1280" cy="265" r="4.5" fill="#47a248" style="animation-delay:-2.26s"/>
+        <text x="1295" y="270.5" class="mono" font-size="14.5" fill="#d7def7">MongoDB</text>
+      </g>
+        <g>
+        <rect x="1385" y="246" width="140" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1406" cy="265" r="4.5" fill="#5b8def" style="animation-delay:-2.69s"/>
+        <text x="1421" y="270.5" class="mono" font-size="14.5" fill="#d7def7">PostgreSQL</text>
+      </g>
+        <g>
+        <rect x="1537" y="246" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1558" cy="265" r="4.5" fill="#3a9ad9" style="animation-delay:-0.12s"/>
+        <text x="1573" y="270.5" class="mono" font-size="14.5" fill="#d7def7">MySQL</text>
+      </g>
+        <g>
+        <rect x="1646" y="246" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1667" cy="265" r="4.5" fill="#4d9bdb" style="animation-delay:-0.55s"/>
+        <text x="1682" y="270.5" class="mono" font-size="14.5" fill="#d7def7">SQLite</text>
+      </g>
+        <g>
+        <rect x="1763" y="246" width="131" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1784" cy="265" r="4.5" fill="#9ece6a" style="animation-delay:-0.98s"/>
+        <text x="1799" y="270.5" class="mono" font-size="14.5" fill="#d7def7">REST APIs</text>
+      </g>
+        <g>
+        <rect x="1906" y="246" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1927" cy="265" r="4.5" fill="#f37726" style="animation-delay:-1.41s"/>
+        <text x="1942" y="270.5" class="mono" font-size="14.5" fill="#d7def7">Jupyter</text>
+      </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="skillRow">
+        <circle cx="52" cy="319" r="4" fill="#9ece6a"/>
+        <text x="66" y="323.5" class="mono" font-size="12" letter-spacing="1.4" fill="#8f9dc2">AI &amp; ML</text>
+        <g clip-path="url(#skillsClip)">
+          <g mask="url(#fade)">
+            <g class="mq4">
+              <g>
+        <rect x="0" y="300" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="21" cy="319" r="4.5" fill="#ee6b4d" style="animation-delay:-2.10s"/>
+        <text x="36" y="324.5" class="mono" font-size="14.5" fill="#d7def7">PyTorch</text>
+      </g>
+        <g>
+        <rect x="126" y="300" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="147" cy="319" r="4.5" fill="#8a7bff" style="animation-delay:-2.53s"/>
+        <text x="162" y="324.5" class="mono" font-size="14.5" fill="#d7def7">OpenCV</text>
+      </g>
+        <g>
+        <rect x="243" y="300" width="157" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="264" cy="319" r="4.5" fill="#f7931e" style="animation-delay:-2.96s"/>
+        <text x="279" y="324.5" class="mono" font-size="14.5" fill="#d7def7">scikit-learn</text>
+      </g>
+        <g>
+        <rect x="412" y="300" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="433" cy="319" r="4.5" fill="#6cc0e0" style="animation-delay:-0.39s"/>
+        <text x="448" y="324.5" class="mono" font-size="14.5" fill="#d7def7">NumPy</text>
+      </g>
+        <g>
+        <rect x="521" y="300" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="542" cy="319" r="4.5" fill="#8f9dff" style="animation-delay:-0.82s"/>
+        <text x="557" y="324.5" class="mono" font-size="14.5" fill="#d7def7">Pandas</text>
+      </g>
+        <g>
+        <rect x="638" y="300" width="140" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="659" cy="319" r="4.5" fill="#4aa3df" style="animation-delay:-1.25s"/>
+        <text x="674" y="324.5" class="mono" font-size="14.5" fill="#d7def7">Matplotlib</text>
+      </g>
+        <g>
+        <rect x="790" y="300" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="811" cy="319" r="4.5" fill="#9ece6a" style="animation-delay:-1.68s"/>
+        <text x="826" y="324.5" class="mono" font-size="14.5" fill="#d7def7">RAG</text>
+      </g>
+        <g>
+        <rect x="881" y="300" width="184" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="902" cy="319" r="4.5" fill="#7dcfff" style="animation-delay:-2.11s"/>
+        <text x="917" y="324.5" class="mono" font-size="14.5" fill="#d7def7">Computer Vision</text>
+      </g>
+              <g>
+        <rect x="1077" y="300" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1098" cy="319" r="4.5" fill="#ee6b4d" style="animation-delay:-2.10s"/>
+        <text x="1113" y="324.5" class="mono" font-size="14.5" fill="#d7def7">PyTorch</text>
+      </g>
+        <g>
+        <rect x="1203" y="300" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1224" cy="319" r="4.5" fill="#8a7bff" style="animation-delay:-2.53s"/>
+        <text x="1239" y="324.5" class="mono" font-size="14.5" fill="#d7def7">OpenCV</text>
+      </g>
+        <g>
+        <rect x="1320" y="300" width="157" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1341" cy="319" r="4.5" fill="#f7931e" style="animation-delay:-2.96s"/>
+        <text x="1356" y="324.5" class="mono" font-size="14.5" fill="#d7def7">scikit-learn</text>
+      </g>
+        <g>
+        <rect x="1489" y="300" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1510" cy="319" r="4.5" fill="#6cc0e0" style="animation-delay:-0.39s"/>
+        <text x="1525" y="324.5" class="mono" font-size="14.5" fill="#d7def7">NumPy</text>
+      </g>
+        <g>
+        <rect x="1598" y="300" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1619" cy="319" r="4.5" fill="#8f9dff" style="animation-delay:-0.82s"/>
+        <text x="1634" y="324.5" class="mono" font-size="14.5" fill="#d7def7">Pandas</text>
+      </g>
+        <g>
+        <rect x="1715" y="300" width="140" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1736" cy="319" r="4.5" fill="#4aa3df" style="animation-delay:-1.25s"/>
+        <text x="1751" y="324.5" class="mono" font-size="14.5" fill="#d7def7">Matplotlib</text>
+      </g>
+        <g>
+        <rect x="1867" y="300" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1888" cy="319" r="4.5" fill="#9ece6a" style="animation-delay:-1.68s"/>
+        <text x="1903" y="324.5" class="mono" font-size="14.5" fill="#d7def7">RAG</text>
+      </g>
+        <g>
+        <rect x="1958" y="300" width="184" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1979" cy="319" r="4.5" fill="#7dcfff" style="animation-delay:-2.11s"/>
+        <text x="1994" y="324.5" class="mono" font-size="14.5" fill="#d7def7">Computer Vision</text>
+      </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="skillRow">
+        <circle cx="52" cy="373" r="4" fill="#e0af68"/>
+        <text x="66" y="377.5" class="mono" font-size="12" letter-spacing="1.4" fill="#8f9dc2">TOOLS &amp; DEVOPS</text>
+        <g clip-path="url(#skillsClip)">
+          <g mask="url(#fade)">
+            <g class="mq5">
+              <g>
+        <rect x="0" y="354" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="21" cy="373" r="4.5" fill="#f05032" style="animation-delay:-2.80s"/>
+        <text x="36" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Git</text>
+      </g>
+        <g>
+        <rect x="91" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="112" cy="373" r="4.5" fill="#e6edf3" style="animation-delay:-0.23s"/>
+        <text x="127" y="378.5" class="mono" font-size="14.5" fill="#d7def7">GitHub</text>
+      </g>
+        <g>
+        <rect x="208" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="229" cy="373" r="4.5" fill="#2496ed" style="animation-delay:-0.66s"/>
+        <text x="244" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Docker</text>
+      </g>
+        <g>
+        <rect x="325" y="354" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="346" cy="373" r="4.5" fill="#fcc624" style="animation-delay:-1.09s"/>
+        <text x="361" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Linux</text>
+      </g>
+        <g>
+        <rect x="434" y="354" width="175" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="455" cy="373" r="4.5" fill="#4d9bff" style="animation-delay:-1.52s"/>
+        <text x="470" y="378.5" class="mono" font-size="14.5" fill="#d7def7">GitHub Actions</text>
+      </g>
+        <g>
+        <rect x="621" y="354" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="642" cy="373" r="4.5" fill="#2bb7c9" style="animation-delay:-1.95s"/>
+        <text x="657" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Arduino</text>
+      </g>
+        <g>
+        <rect x="747" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="768" cy="373" r="4.5" fill="#e6edf3" style="animation-delay:-2.38s"/>
+        <text x="783" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Vercel</text>
+      </g>
+        <g>
+        <rect x="864" y="354" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="885" cy="373" r="4.5" fill="#f05032" style="animation-delay:-2.81s"/>
+        <text x="900" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Git</text>
+      </g>
+        <g>
+        <rect x="955" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="976" cy="373" r="4.5" fill="#e6edf3" style="animation-delay:-0.24s"/>
+        <text x="991" y="378.5" class="mono" font-size="14.5" fill="#d7def7">GitHub</text>
+      </g>
+        <g>
+        <rect x="1072" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1093" cy="373" r="4.5" fill="#2496ed" style="animation-delay:-0.67s"/>
+        <text x="1108" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Docker</text>
+      </g>
+        <g>
+        <rect x="1189" y="354" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1210" cy="373" r="4.5" fill="#fcc624" style="animation-delay:-1.10s"/>
+        <text x="1225" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Linux</text>
+      </g>
+        <g>
+        <rect x="1298" y="354" width="175" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1319" cy="373" r="4.5" fill="#4d9bff" style="animation-delay:-1.53s"/>
+        <text x="1334" y="378.5" class="mono" font-size="14.5" fill="#d7def7">GitHub Actions</text>
+      </g>
+        <g>
+        <rect x="1485" y="354" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1506" cy="373" r="4.5" fill="#2bb7c9" style="animation-delay:-1.96s"/>
+        <text x="1521" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Arduino</text>
+      </g>
+        <g>
+        <rect x="1611" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1632" cy="373" r="4.5" fill="#e6edf3" style="animation-delay:-2.39s"/>
+        <text x="1647" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Vercel</text>
+      </g>
+              <g>
+        <rect x="1728" y="354" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1749" cy="373" r="4.5" fill="#f05032" style="animation-delay:-2.80s"/>
+        <text x="1764" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Git</text>
+      </g>
+        <g>
+        <rect x="1819" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1840" cy="373" r="4.5" fill="#e6edf3" style="animation-delay:-0.23s"/>
+        <text x="1855" y="378.5" class="mono" font-size="14.5" fill="#d7def7">GitHub</text>
+      </g>
+        <g>
+        <rect x="1936" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="1957" cy="373" r="4.5" fill="#2496ed" style="animation-delay:-0.66s"/>
+        <text x="1972" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Docker</text>
+      </g>
+        <g>
+        <rect x="2053" y="354" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2074" cy="373" r="4.5" fill="#fcc624" style="animation-delay:-1.09s"/>
+        <text x="2089" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Linux</text>
+      </g>
+        <g>
+        <rect x="2162" y="354" width="175" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2183" cy="373" r="4.5" fill="#4d9bff" style="animation-delay:-1.52s"/>
+        <text x="2198" y="378.5" class="mono" font-size="14.5" fill="#d7def7">GitHub Actions</text>
+      </g>
+        <g>
+        <rect x="2349" y="354" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2370" cy="373" r="4.5" fill="#2bb7c9" style="animation-delay:-1.95s"/>
+        <text x="2385" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Arduino</text>
+      </g>
+        <g>
+        <rect x="2475" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2496" cy="373" r="4.5" fill="#e6edf3" style="animation-delay:-2.38s"/>
+        <text x="2511" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Vercel</text>
+      </g>
+        <g>
+        <rect x="2592" y="354" width="79" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2613" cy="373" r="4.5" fill="#f05032" style="animation-delay:-2.81s"/>
+        <text x="2628" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Git</text>
+      </g>
+        <g>
+        <rect x="2683" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2704" cy="373" r="4.5" fill="#e6edf3" style="animation-delay:-0.24s"/>
+        <text x="2719" y="378.5" class="mono" font-size="14.5" fill="#d7def7">GitHub</text>
+      </g>
+        <g>
+        <rect x="2800" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2821" cy="373" r="4.5" fill="#2496ed" style="animation-delay:-0.67s"/>
+        <text x="2836" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Docker</text>
+      </g>
+        <g>
+        <rect x="2917" y="354" width="97" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="2938" cy="373" r="4.5" fill="#fcc624" style="animation-delay:-1.10s"/>
+        <text x="2953" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Linux</text>
+      </g>
+        <g>
+        <rect x="3026" y="354" width="175" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3047" cy="373" r="4.5" fill="#4d9bff" style="animation-delay:-1.53s"/>
+        <text x="3062" y="378.5" class="mono" font-size="14.5" fill="#d7def7">GitHub Actions</text>
+      </g>
+        <g>
+        <rect x="3213" y="354" width="114" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3234" cy="373" r="4.5" fill="#2bb7c9" style="animation-delay:-1.96s"/>
+        <text x="3249" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Arduino</text>
+      </g>
+        <g>
+        <rect x="3339" y="354" width="105" height="38" rx="19" fill="#151d32" stroke="#2a3757" stroke-width="1.2"/>
+        <circle class="sdot" cx="3360" cy="373" r="4.5" fill="#e6edf3" style="animation-delay:-2.39s"/>
+        <text x="3375" y="378.5" class="mono" font-size="14.5" fill="#d7def7">Vercel</text>
+      </g>
+            </g>
+          </g>
+        </g>
+      </g>
+</svg>

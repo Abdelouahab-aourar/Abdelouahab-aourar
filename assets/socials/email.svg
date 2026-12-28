@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" width="112" height="112" role="img" aria-label="Email">
+  <title>Email</title>
+  <defs>
+    <linearGradient id="tileBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#182238"/>
+      <stop offset="1" stop-color="#0f1627"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f7768e" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#f7768e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7768e"><animate attributeName="offset" values="0;0.16;0" dur="6s" begin="-3.1ss" repeatCount="indefinite"/></stop>
+      <stop offset="0.5" stop-color="#e0af68"><animate attributeName="offset" values="0.5;0.7;0.5" dur="6s" begin="-3.1ss" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#bb9af7"><animate attributeName="offset" values="1;0.84;1" dur="6s" begin="-3.1ss" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    
+    <clipPath id="tileClip"><rect x="10" y="10" width="92" height="92" rx="22"/></clipPath>
+    <style><![CDATA[
+    .tile { animation: float 5.8s ease-in-out infinite; animation-delay: -1.6s; }
+    .glow { animation: glowPulse 4.4s ease-in-out infinite; animation-delay: -2s; }
+    .shine { animation: shineSweep 7.4s ease-in-out infinite; animation-delay: -3s; }
+    .borderGlow { animation: borderGlow 3.8s ease-in-out infinite; animation-delay: -3.1s; }
+    .borderTrace { animation: borderTrace 4.8s linear infinite; animation-delay: -3.1s; }
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    @keyframes glowPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 0.9; } }
+    @keyframes borderGlow { 0%, 100% { opacity: 0.16; } 50% { opacity: 0.42; } }
+    @keyframes shineSweep { 0%, 58% { transform: translateX(0px); } 86%, 100% { transform: translateX(200px); } }
+    @keyframes borderTrace { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    ]]></style>
+  </defs>
+  <g class="tile">
+    <rect class="borderGlow" x="10" y="10" width="92" height="92" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="5"/>
+    <rect x="10" y="10" width="92" height="92" rx="22" fill="url(#tileBg)" stroke="url(#borderGrad)" stroke-width="2"/>
+    <rect class="borderTrace" x="10" y="10" width="92" height="92" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2.2" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86"/>
+    <g clip-path="url(#tileClip)">
+      <circle class="glow" cx="56" cy="54" r="38" fill="url(#glow)"/>
+      <g class="shine"><rect x="-60" y="0" width="38" height="112" fill="url(#shineGrad)"/></g>
+    </g>
+    <g transform="translate(33 33) scale(0.359375)">
+      <path fill="#fff" d="M44.59 4.21a63.28 63.28 0 004.33 120.9 67.6 67.6 0 0032.36.35 57.13 57.13 0 0025.9-13.46 57.44 57.44 0 0016-26.26 74.33 74.33 0 001.61-33.58H65.27v24.69h34.47a29.72 29.72 0 01-12.66 19.52 36.16 36.16 0 01-13.93 5.5 41.29 41.29 0 01-15.1 0A37.16 37.16 0 0144 95.74a39.3 39.3 0 01-14.5-19.42 38.31 38.31 0 010-24.63 39.25 39.25 0 019.18-14.91A37.17 37.17 0 0176.13 27a34.28 34.28 0 0113.64 8q5.83-5.8 11.64-11.63c2-2.09 4.18-4.08 6.15-6.22A61.22 61.22 0 0087.2 4.59a64 64 0 00-42.61-.38z"/><path fill="#e33629" d="M44.59 4.21a64 64 0 0142.61.37 61.22 61.22 0 0120.35 12.62c-2 2.14-4.11 4.14-6.15 6.22Q95.58 29.23 89.77 35a34.28 34.28 0 00-13.64-8 37.17 37.17 0 00-37.46 9.74 39.25 39.25 0 00-9.18 14.91L8.76 35.6A63.53 63.53 0 0144.59 4.21z"/><path fill="#f8bd00" d="M3.26 51.5a62.93 62.93 0 015.5-15.9l20.73 16.09a38.31 38.31 0 000 24.63q-10.36 8-20.73 16.08a63.33 63.33 0 01-5.5-40.9z"/><path fill="#587dbd" d="M65.27 52.15h59.52a74.33 74.33 0 01-1.61 33.58 57.44 57.44 0 01-16 26.26c-6.69-5.22-13.41-10.4-20.1-15.62a29.72 29.72 0 0012.66-19.54H65.27c-.01-8.22 0-16.45 0-24.68z"/><path fill="#319f43" d="M8.75 92.4q10.37-8 20.73-16.08A39.3 39.3 0 0044 95.74a37.16 37.16 0 0014.08 6.08 41.29 41.29 0 0015.1 0 36.16 36.16 0 0013.93-5.5c6.69 5.22 13.41 10.4 20.1 15.62a57.13 57.13 0 01-25.9 13.47 67.6 67.6 0 01-32.36-.35 63 63 0 01-23-11.59A63.73 63.73 0 018.75 92.4z"/>
+    </g>
+  </g>
+</svg>

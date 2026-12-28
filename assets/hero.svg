@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" width="1200" height="372" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Abdelouahab Aourar — Software Engineer &amp; AI Enthusiast</title>
+  <desc id="heroDesc">Animated banner: Abdelouahab Aourar, Software Engineer and AI Enthusiast, third-year CS student at ENSIA, with a typing tagline and an animated code card.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1e"/>
+      <stop offset="0.5" stop-color="#121a30"/>
+      <stop offset="1" stop-color="#0b1122"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#bb9af7" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7dcfff" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"><animate attributeName="offset" values="0;0.22;0" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="0.25" stop-color="#7dcfff"><animate attributeName="offset" values="0.22;0.48;0.22" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="0.5" stop-color="#bb9af7"><animate attributeName="offset" values="0.48;0.75;0.48" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="0.75" stop-color="#7dcfff"><animate attributeName="offset" values="0.72;1;0.72" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#7aa2f7"><animate attributeName="offset" values="0.92;1.2;0.92" dur="7s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="blobBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3d59a1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3d59a1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7a4fbf" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7a4fbf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2ac3de" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#2ac3de" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cardGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#3b4261" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#bb9af7" stop-opacity="0.5"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7aa2f7" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <clipPath id="heroClip"><rect width="1200" height="372" rx="26"/></clipPath>
+    <clipPath id="cardClip"><rect x="770" y="62" width="366" height="248" rx="18"/></clipPath>
+    <style><![CDATA[
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .particle { opacity: 0.2; animation-name: twinkle; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+    .bar { animation: barPulse 2.6s ease-in-out infinite; }
+    .phrase { opacity: 0; }
+    .codeLine { opacity: 0; animation-name: blinkCol; animation-duration: 1.05s; animation-iteration-count: infinite; animation-timing-function: steps(1); }
+    @keyframes blinkCol { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.85; } }
+    @keyframes barPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @keyframes drift1 { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(-46px, 26px); } }
+    @keyframes drift2 { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(38px, -24px); } }
+    @keyframes drift3 { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(24px, 18px); } }
+    .blob1 { animation: drift1 14s ease-in-out infinite; }
+    .blob2 { animation: drift2 18s ease-in-out infinite; }
+    .blob3 { animation: drift3 20s ease-in-out infinite; }
+    .ping { animation: ping 2.2s ease-out infinite; transform-origin: 84px 68px; }
+    @keyframes ping { 0% { transform: scale(0.7); opacity: 0.8; } 80%, 100% { transform: scale(2.1); opacity: 0; } }
+    
+    @keyframes ph1 {
+      0%, 0% { opacity: 0; transform: translateY(8px); }
+      3.00%, 27.00% { opacity: 1; transform: translateY(0); }
+      32.00%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    .phrase.p1 { animation: ph1 12s linear infinite; }
+    @keyframes ph2 {
+      0%, 33.32% { opacity: 0; transform: translateY(8px); }
+      36.33%, 60.33% { opacity: 1; transform: translateY(0); }
+      65.33%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    .phrase.p2 { animation: ph2 12s linear infinite; }
+    @keyframes ph3 {
+      0%, 66.66% { opacity: 0; transform: translateY(8px); }
+      69.67%, 93.67% { opacity: 1; transform: translateY(0); }
+      98.67%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    .phrase.p3 { animation: ph3 12s linear infinite; }
+    
+    @keyframes l1 {
+      0%, 4.00% { opacity: 0; transform: translateX(-6px); }
+      6.00%, 86% { opacity: 1; transform: translateX(0); }
+      93%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .line.l1 { animation: l1 10s linear infinite; }
+    @keyframes l2 {
+      0%, 8.20% { opacity: 0; transform: translateX(-6px); }
+      10.20%, 86% { opacity: 1; transform: translateX(0); }
+      93%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .line.l2 { animation: l2 10s linear infinite; }
+    @keyframes l3 {
+      0%, 12.40% { opacity: 0; transform: translateX(-6px); }
+      14.40%, 86% { opacity: 1; transform: translateX(0); }
+      93%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .line.l3 { animation: l3 10s linear infinite; }
+    @keyframes l4 {
+      0%, 16.60% { opacity: 0; transform: translateX(-6px); }
+      18.60%, 86% { opacity: 1; transform: translateX(0); }
+      93%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .line.l4 { animation: l4 10s linear infinite; }
+    @keyframes l5 {
+      0%, 20.80% { opacity: 0; transform: translateX(-6px); }
+      22.80%, 86% { opacity: 1; transform: translateX(0); }
+      93%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .line.l5 { animation: l5 10s linear infinite; }
+    @keyframes l6 {
+      0%, 25.00% { opacity: 0; transform: translateX(-6px); }
+      27.00%, 86% { opacity: 1; transform: translateX(0); }
+      93%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .line.l6 { animation: l6 10s linear infinite; }
+    @keyframes l7 {
+      0%, 29.20% { opacity: 0; transform: translateX(-6px); }
+      31.20%, 86% { opacity: 1; transform: translateX(0); }
+      93%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .line.l7 { animation: l7 10s linear infinite; }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1200" height="372" fill="url(#bg)"/>
+    <rect width="1200" height="372" fill="url(#grid)"/>
+    <g class="blob1"><circle cx="980" cy="30" r="330" fill="url(#blobBlue)"/></g>
+    <g class="blob2"><circle cx="760" cy="360" r="290" fill="url(#blobPurple)"/></g>
+    <g class="blob3"><circle cx="110" cy="40" r="250" fill="url(#blobCyan)"/></g>
+    <g>
+      <circle class="particle" cx="40.4" cy="193.8" r="2.10" fill="#7dcfff" style="animation-duration:4.00s;animation-delay:-0.98s"/>
+      <circle class="particle" cx="1133.0" cy="189.9" r="1.80" fill="#7dcfff" style="animation-duration:3.14s;animation-delay:-4.08s"/>
+      <circle class="particle" cx="1048.6" cy="170.8" r="1.37" fill="#7dcfff" style="animation-duration:3.40s;animation-delay:-1.62s"/>
+      <circle class="particle" cx="155.9" cy="283.1" r="1.80" fill="#c0caf5" style="animation-duration:5.16s;animation-delay:-0.39s"/>
+      <circle class="particle" cx="643.7" cy="69.4" r="2.29" fill="#bb9af7" style="animation-duration:4.31s;animation-delay:-2.25s"/>
+      <circle class="particle" cx="301.5" cy="31.9" r="1.03" fill="#c0caf5" style="animation-duration:5.73s;animation-delay:-3.93s"/>
+      <circle class="particle" cx="679.3" cy="271.1" r="1.94" fill="#7dcfff" style="animation-duration:4.00s;animation-delay:-1.34s"/>
+      <circle class="particle" cx="433.9" cy="230.5" r="1.55" fill="#7aa2f7" style="animation-duration:4.49s;animation-delay:-0.79s"/>
+      <circle class="particle" cx="548.3" cy="132.1" r="1.29" fill="#7aa2f7" style="animation-duration:5.96s;animation-delay:-2.73s"/>
+      <circle class="particle" cx="139.8" cy="341.9" r="1.65" fill="#9ece6a" style="animation-duration:3.40s;animation-delay:-2.72s"/>
+      <circle class="particle" cx="1154.9" cy="88.0" r="2.03" fill="#7dcfff" style="animation-duration:4.20s;animation-delay:-3.74s"/>
+      <circle class="particle" cx="239.4" cy="284.2" r="2.21" fill="#7aa2f7" style="animation-duration:2.90s;animation-delay:-0.67s"/>
+      <circle class="particle" cx="753.9" cy="148.2" r="1.37" fill="#bb9af7" style="animation-duration:4.47s;animation-delay:-0.52s"/>
+      <circle class="particle" cx="1141.6" cy="138.2" r="2.15" fill="#7dcfff" style="animation-duration:4.93s;animation-delay:-4.58s"/>
+      <circle class="particle" cx="562.3" cy="167.3" r="2.38" fill="#bb9af7" style="animation-duration:5.93s;animation-delay:-1.60s"/>
+      <circle class="particle" cx="929.5" cy="301.5" r="2.11" fill="#bb9af7" style="animation-duration:5.45s;animation-delay:-2.66s"/>
+      <circle class="particle" cx="384.3" cy="136.5" r="1.47" fill="#bb9af7" style="animation-duration:4.61s;animation-delay:-3.26s"/>
+      <circle class="particle" cx="110.5" cy="182.8" r="1.68" fill="#7aa2f7" style="animation-duration:5.04s;animation-delay:-1.94s"/>
+      <circle class="particle" cx="540.5" cy="323.8" r="1.19" fill="#bb9af7" style="animation-duration:3.74s;animation-delay:-2.05s"/>
+      <circle class="particle" cx="312.9" cy="143.5" r="2.07" fill="#c0caf5" style="animation-duration:2.86s;animation-delay:-2.39s"/>
+      <circle class="particle" cx="960.2" cy="196.3" r="1.19" fill="#bb9af7" style="animation-duration:3.21s;animation-delay:-4.06s"/>
+      <circle class="particle" cx="478.7" cy="52.1" r="1.90" fill="#7dcfff" style="animation-duration:3.61s;animation-delay:-1.93s"/>
+    </g>
+
+    <!-- badge -->
+    <rect x="64" y="52" width="292" height="32" rx="16" fill="#7aa2f7" fill-opacity="0.1" stroke="#7aa2f7" stroke-opacity="0.4"/>
+    <circle class="ping" cx="84" cy="68" r="5" fill="none" stroke="#9ece6a" stroke-width="1.6"/>
+    <circle cx="84" cy="68" r="4.2" fill="#9ece6a"/>
+    <text x="98" y="73" class="mono" font-size="12.5" letter-spacing="1.3" fill="#a9c4ff">THIRD-YEAR CS STUDENT · ENSIA</text>
+
+    <!-- name + roles -->
+    <text x="64" y="164" font-size="60" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5">Abdelouahab Aourar</text>
+    <text x="64" y="204" font-size="21" font-weight="600" fill="#c6d0ef">Software Engineer <tspan fill="#7aa2f7">·</tspan> AI Enthusiast</text>
+
+    <text x="64" y="252" class="mono" font-size="17" fill="#7dcfff">&gt;</text>
+    
+      <g class="phrase p1">
+        <text x="86" y="252" class="mono" font-size="17" fill="#9ece6a">building AI that solves real problems</text>
+        <rect x="469.4" y="238" width="9" height="19" rx="1.5" fill="#7dcfff"/>
+      </g>
+      <g class="phrase p2">
+        <text x="86" y="252" class="mono" font-size="17" fill="#7dcfff">crafting fast, cross-platform desktop apps</text>
+        <rect x="520.4" y="238" width="9" height="19" rx="1.5" fill="#7dcfff"/>
+      </g>
+      <g class="phrase p3">
+        <text x="86" y="252" class="mono" font-size="17" fill="#bb9af7">turning ideas into shipped software</text>
+        <rect x="449.0" y="238" width="9" height="19" rx="1.5" fill="#7dcfff"/>
+      </g>
+
+    <!-- chips -->
+    <rect x="64" y="292" width="80.5" height="28" rx="14" fill="#18223a" stroke="#2c3b5e" stroke-width="1"/>
+      <text x="78.0" y="310.5" class="mono" font-size="12.5" fill="#a9bce6">AI / ML</text>
+      <rect x="154.5" y="292" width="118.0" height="28" rx="14" fill="#18223a" stroke="#2c3b5e" stroke-width="1"/>
+      <text x="168.5" y="310.5" class="mono" font-size="12.5" fill="#a9bce6">Rust + Tauri</text>
+      <rect x="282.5" y="292" width="140.5" height="28" rx="14" fill="#18223a" stroke="#2c3b5e" stroke-width="1"/>
+      <text x="296.5" y="310.5" class="mono" font-size="12.5" fill="#a9bce6">React / Next.js</text>
+      <rect x="433" y="292" width="103.0" height="28" rx="14" fill="#18223a" stroke="#2c3b5e" stroke-width="1"/>
+      <text x="447.0" y="310.5" class="mono" font-size="12.5" fill="#a9bce6">Mobile Dev</text>
+      <rect x="546" y="292" width="73.0" height="28" rx="14" fill="#18223a" stroke="#2c3b5e" stroke-width="1"/>
+      <text x="560.0" y="310.5" class="mono" font-size="12.5" fill="#a9bce6">Python</text>
+
+    <!-- code card -->
+    <ellipse cx="953" cy="326" rx="210" ry="34" fill="url(#cardGlow)"/>
+    <rect x="770" y="62" width="366" height="248" rx="18" fill="#0c1325" stroke="url(#cardBorder)" stroke-width="1.5"/>
+    <g clip-path="url(#cardClip)">
+      <rect x="770" y="62" width="366" height="40" fill="#131c33"/>
+      <line x1="770" y1="102" x2="1136" y2="102" stroke="#263354" stroke-width="1"/>
+      <circle cx="794" cy="82" r="5" fill="#f7768e"/>
+      <circle cx="812" cy="82" r="5" fill="#e0af68"/>
+      <circle cx="830" cy="82" r="5" fill="#9ece6a"/>
+      <text x="953" y="87" text-anchor="middle" class="mono" font-size="12.5" fill="#8b9cc7">abdelouahab.ts</text>
+      <!-- animated accent bar -->
+      <rect class="bar" x="770" y="100" width="120" height="2" fill="#7dcfff"/>
+      <text x="796" y="140" class="mono line l1" font-size="14.5"><tspan fill="#bb9af7">const</tspan><tspan fill="#7dcfff"> dev</tspan><tspan fill="#89a0c9"> = {</tspan></text>
+      <text x="796" y="165.5" class="mono line l2" font-size="14.5"><tspan fill="#7aa2f7">  name: </tspan><tspan fill="#9ece6a">&quot;Abdelouahab Aourar&quot;</tspan><tspan fill="#89a0c9">,</tspan></text>
+      <text x="796" y="191" class="mono line l3" font-size="14.5"><tspan fill="#7aa2f7">  role: </tspan><tspan fill="#9ece6a">&quot;Software Engineer&quot;</tspan><tspan fill="#89a0c9">,</tspan></text>
+      <text x="796" y="216.5" class="mono line l4" font-size="14.5"><tspan fill="#7aa2f7">  focus: </tspan><tspan fill="#89a0c9">[</tspan><tspan fill="#9ece6a">&quot;AI&quot;</tspan><tspan fill="#89a0c9">, </tspan><tspan fill="#9ece6a">&quot;Rust&quot;</tspan><tspan fill="#89a0c9">, </tspan><tspan fill="#9ece6a">&quot;React&quot;</tspan><tspan fill="#89a0c9">],</tspan></text>
+      <text x="796" y="242" class="mono line l5" font-size="14.5"><tspan fill="#7aa2f7">  school: </tspan><tspan fill="#9ece6a">&quot;ENSIA · 3rd year&quot;</tspan><tspan fill="#89a0c9">,</tspan></text>
+      <text x="796" y="267.5" class="mono line l6" font-size="14.5"><tspan fill="#7aa2f7">  motto: </tspan><tspan fill="#9ece6a">&quot;build · learn · ship&quot;</tspan><tspan fill="#89a0c9">,</tspan></text>
+      <text x="796" y="293" class="mono line l7" font-size="14.5"><tspan fill="#89a0c9">};</tspan></text>
+      <g class="line l7"><rect class="codeLine" x="824" y="279" width="8" height="17" rx="1" fill="#7dcfff"/></g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="370.5" rx="25.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>

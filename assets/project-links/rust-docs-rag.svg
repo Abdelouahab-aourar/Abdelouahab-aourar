@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 182 46" width="182" height="46" role="img" aria-label="rust-docs-rag">
+  <title>rust-docs-rag</title>
+  <defs>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#182238"/>
+      <stop offset="1" stop-color="#0f1627"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0af68"><animate attributeName="offset" values="0;0.16;0" dur="6s" begin="-0.7s" repeatCount="indefinite"/></stop>
+      <stop offset="0.5" stop-color="#f7768e"><animate attributeName="offset" values="0.5;0.7;0.5" dur="6s" begin="-0.7s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#bb9af7"><animate attributeName="offset" values="1;0.84;1" dur="6s" begin="-0.7s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0af68"/>
+      <stop offset="1" stop-color="#f7768e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e0af68" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#e0af68" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pillClip"><rect x="1.5" y="1.5" width="179" height="43" rx="14"/></clipPath>
+    <style><![CDATA[
+    text { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .borderGlow { animation: borderGlow 3.8s ease-in-out infinite; animation-delay: -0.7s; }
+    .borderTrace { animation: borderTrace 4.8s linear infinite; animation-delay: -0.77s; }
+    .shine { animation: shineSweep 6.4s ease-in-out infinite; animation-delay: -0.56s; }
+    .arrow { animation: arrowSlide 2.2s ease-in-out infinite; animation-delay: -0.39s; }
+    .iconPulse { animation: iconPulse 3.4s ease-in-out infinite; animation-delay: -0.39s; }
+    @keyframes borderGlow { 0%, 100% { opacity: 0.16; } 50% { opacity: 0.42; } }
+    @keyframes borderTrace { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes shineSweep { 0%, 58% { transform: translateX(0px); } 86%, 100% { transform: translateX(242px); } }
+    @keyframes arrowSlide { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(3.5px); } }
+    @keyframes iconPulse { 0%, 100% { opacity: 0.92; } 50% { opacity: 1; } }
+    ]]></style>
+  </defs>
+  <rect class="borderGlow" x="1.5" y="1.5" width="179" height="43" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="5"/>
+  <rect x="1.5" y="1.5" width="179" height="43" rx="14" fill="url(#pillBg)" stroke="url(#borderGrad)" stroke-width="1.8"/>
+  <g clip-path="url(#pillClip)">
+    <circle cx="34" cy="23" r="64" fill="url(#glow)"/>
+    <g class="shine"><rect x="-44" y="0" width="34" height="46" fill="url(#shineGrad)"/></g>
+  </g>
+  <rect class="borderTrace" x="1.5" y="1.5" width="179" height="43" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.9" stroke-linecap="round" pathLength="100" stroke-dasharray="13 87"/>
+  <g class="iconPulse">
+    <rect x="11" y="11" width="24" height="24" rx="8" fill="url(#iconGrad)"/>
+    <g transform="translate(16,16)">
+        <path d="M2.2 2.8a1.3 1.3 0 011.3-1.3h8.3v11.1H3.5a1.3 1.3 0 00-1.3 1.3V2.8zM2.2 13.1a1.3 1.3 0 011.3-1.3h8.3M4.8 4.6h4.4" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+  </g>
+  <text x="43" y="27.6" font-size="12.5" font-weight="700" letter-spacing="0.15" fill="#d5def7">rust-docs-rag</text>
+  <g transform="translate(155,17)">
+    <g class="arrow">
+      <path d="M1 6h9M6.5 2.5L10 6l-3.5 3.5" fill="none" stroke="#e0af68" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
